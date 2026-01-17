@@ -1,0 +1,11 @@
+{
+  "buildCommand": "pip install -r requirements.txt",
+  "framework": "python",
+  "serverlessFunctionRegion": "us-east-1",
+  "env": {
+    "ANALYTICS_ENABLED": "true"
+  },
+  "git": {
+    "deploymentEnabled": true
+  }
+}
